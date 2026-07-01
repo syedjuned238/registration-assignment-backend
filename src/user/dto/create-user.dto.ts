@@ -34,7 +34,7 @@ export class CreateUserDto {
 
     @ApiProperty({ example: '+911234567890' })
     @IsNotEmpty()
-    @Matches(/^\+?[1-9]\d{6,14}$/, { message: 'Enter a valid phone number with country code' })
+    @Matches(/^\+[1-9]\d{6,14}$/, { message: 'Phone number must include country code (e.g. +911234567890)' })
     phoneNumber: string;
 
     @ApiPropertyOptional({ example: 'Jr. Fullstack Engineer' })
